@@ -1,0 +1,6 @@
+{
+  "name": "Little Italy",
+  "description": "Pizzaria artesanal Little Italy - Sabor que conecta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
